@@ -1,1 +1,3 @@
-Welcome to the pySW4 wiki!
+pySW4 is an open-source project dedicated to provide a Python framework for
+working with numerical simulations of seismic-wave propagation with [SW4](https://geodynamics.org/cig/software/sw4/) in all
+phases of the task. Preprocessing, post-processing and runtime visualization. It also provides several other tools for handling GeoTIFF files such as ASTER-GDEM tiles and others, plotting shaded-relief DEM maps and draping data over them, creating movies from image sequences, etc.
