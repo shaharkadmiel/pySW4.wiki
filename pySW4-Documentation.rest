@@ -1,19 +1,10 @@
-pySW4 is an open-source project dedicated to provide a Python framework for
-working with numerical simulations of seismic-wave propagation with `SW4 <https://geodynamics.org/cig/software/sw4/>`_ in all
-phases of the task. Preprocessing, post-processing and runtime visualization. It also provides several other tools for handling GeoTIFF files such as ASTER-GDEM tiles and others, plotting shaded-relief DEM maps and draping data over them, creating movies from image sequences, etc.
+pySW4 is an open-source project dedicated to provide a Python framework for working with numerical simulations of seismic-wave propagation with `SW4 <https://geodynamics.org/cig/software/sw4/>`_ in all phases of the task. Preprocessing, post-processing and runtime visualization. It also provides several other tools for handling GeoTIFF files such as ASTER-GDEM tiles and others, plotting shaded-relief DEM maps and draping data over them, creating movies from image sequences, etc.
 
-The functionality is provided through 5
-sub-packages which include pre- and post-processing routines including
-the :mod:`~pySW4.prep.rfileIO` library for interaction, reading and
-writing seismic models in the rfile format.
+The functionality is provided through 5 sub-packages which include pre- and post-processing routines including the `rfileIO <http://shaharkadmiel.github.io/pySW4/packages/pySW4.prep.rfileIO.html>`_ library for interaction, reading and writing seismic models in the rfile format.
 
-There are some usefull utilities for geodesic projections of data and
-for reading and writing GeoTIFF files.
+There are some useful utilities for geodesic projections of data and for reading and writing GeoTIFF files.
 
-In the command line interface scrips, there are some quick
-and dirty plotting routines which can be run from the command
-line. It may be usefull to run these scrips on the server-end while the
-computation is running in order to generate *pseudo-RunTime*
+In the command line interface `scripts <http://shaharkadmiel.github.io/pySW4/packages/pySW4.cli.html>`_, there are some quick and dirty plotting routines which can be run from the command line. It may be useful to run these scripts on the server-end while the computation is running in order to generate *pseudo-RunTime*
 visualization of the results.
 
 Installation
